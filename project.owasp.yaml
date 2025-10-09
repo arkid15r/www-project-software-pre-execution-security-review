@@ -1,0 +1,19 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Nadarajah Himasuthan
+    email: nadarajah.himasuthan@owasp.org
+level: 2
+name: OWASP Software Pre-Execution Security Review
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-software-pre-execution-security-review
+    url: https://github.com/OWASP/www-project-software-pre-execution-security-review
+    description: OWASP Foundation Web Repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-software-pre-execution-security-review
